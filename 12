@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yingrui Lyu</title>
+</head>
+
+<body>
+
+    <h1>欢迎来到我的个人主页</h1>
+
+    <h2>个人简介</h2>
+
+    <p>
+        本人性格开朗、积极向上，乐于助人，具有良好的团队合作精神和沟通能力。
+        学习认真，工作负责，兴趣广泛，热爱运动和阅读。
+        善于接受新事物，能够快速适应环境，
+        愿意不断提升自我，实现个人价值。
+    </p>
+
+</body>
+</html>
